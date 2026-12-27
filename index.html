@@ -88,6 +88,7 @@
       border-radius: 20px;
       overflow: hidden;
     }
+    .plc { --accent: #076764; --wash: #e2f5f3; --tint: #bdece7 }
     .mold { --accent: #007e73; --wash: #e6f8f5; --tint: #d0f4ef }
     .control { --accent: #6844cf; --wash: #f1edff; --tint: #e8dfff }
     .art {
@@ -202,11 +203,21 @@
     </header>
     <h2 id="title">项目分支</h2>
     <nav aria-labelledby="title">
+      <!--
       <a href="branches/main.html">
         <div class="art"><img src="assets/machining.svg" alt=""></div>
         <div class="copy">
           <h3>机械刷题</h3>
           <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>main</p>
+          <span class="enter">进入网站<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </div>
+      </a>
+      -->
+      <a class="plc" href="branches/electrical-plc.html">
+        <div class="art"><img src="assets/plc.svg" alt=""></div>
+        <div class="copy">
+          <h3>电器控制与PLC</h3>
+          <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>review/electrical-plc</p>
           <span class="enter">进入网站<svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </div>
       </a>
