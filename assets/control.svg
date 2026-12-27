@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs><filter id="blur" x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<ellipse cx="163" cy="136" rx="83" ry="9" filter="url(#blur)" fill="#583bc6" opacity=".27"/>
+<linearGradient id="case" x2="1" y2="1">
+<stop offset="0.000" stop-color="#faf6ff"/>
+<stop offset="0.500" stop-color="#e3dafe"/>
+<stop offset="1.000" stop-color="#b9a6ff"/>
+</linearGradient>
+<linearGradient id="edge" x2="0.1" y2="1">
+<stop offset="0.000" stop-color="#bca6ff"/>
+<stop offset="0.500" stop-color="#7b5cf0"/>
+<stop offset="1.000" stop-color="#4434ab"/>
+</linearGradient>
+<linearGradient id="base" x2="1" y2="0.4">
+<stop offset="0.000" stop-color="#a689ff"/>
+<stop offset="1.000" stop-color="#5243bf"/>
+</linearGradient>
+<linearGradient id="screen" x2="0.95" y2="0.3">
+<stop offset="0.000" stop-color="#272165"/>
+<stop offset="0.500" stop-color="#46329c"/>
+<stop offset="1.000" stop-color="#5c3fc2"/>
+</linearGradient>
+<linearGradient id="knob" x2="0.3" y2="1">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#e2d7ff"/>
+<stop offset="1.000" stop-color="#b69cff"/>
+</linearGradient>
+<rect x="93" y="119" width="17" height="11" rx="3" fill="#554299" stroke="none" stroke-width="1"/>
+<rect x="202" y="126" width="17" height="11" rx="3" fill="#554299" stroke="none" stroke-width="1"/>
+<rect x="234" y="101" width="17" height="11" rx="3" fill="#554299" stroke="none" stroke-width="1"/>
+<g transform="translate(110.24 16.479999999999997) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(109.08 17.159999999999997) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(107.91999999999999 17.84) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(106.75999999999999 18.52) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(105.6 19.2) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(104.44 19.88) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(103.28 20.56) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(102.12 21.24) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(100.96000000000001 21.919999999999998) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(99.8 22.599999999999998) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(98.64 23.279999999999998) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(97.47999999999999 23.959999999999997) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(96.32 24.639999999999997) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(95.16 25.32) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(94.0 26.0) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(92.84 26.68) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(91.68 27.36) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(90.52 28.04) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(89.36 28.72) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(88.2 29.4) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(87.03999999999999 30.08) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(85.88 30.759999999999998) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(84.72 31.439999999999998) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(83.56 32.12) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(82.4 32.8) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(81.24 33.48) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(80.08 34.16) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(78.92 34.84) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(77.76 35.519999999999996) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(76.6 36.2) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(75.44 36.88) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(74.28 37.56) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(73.12 38.24) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(71.96 38.92) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(70.8 39.6) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(69.64 40.28) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#edge)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(68.48 40.96) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#case)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(67.32 41.64) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#case)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(66.16 42.32) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#case)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(65.0 43.0) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#case)" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(65 43) skewY(6)">
+<rect x="0" y="0" width="142" height="85" rx="8" fill="url(#case)" stroke="#f6f2ff" stroke-width="1.4"/>
+<rect x="6" y="6" width="130" height="73" rx="5" fill="url(#knob)" stroke="#ddd2ff" stroke-width="1.2"/>
+<rect x="10" y="10" width="86" height="60" rx="5" fill="url(#base)" stroke="#faf7ff" stroke-width="1.4"/>
+<rect x="13" y="13" width="80" height="54" rx="3" fill="url(#screen)" stroke="#38297c" stroke-width="1"/>
+<path d="M17 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M25 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M33 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M41 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M49 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M57 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M65 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M73 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M81 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M89 15v49" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 20h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 28h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 36h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 44h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 52h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 60h76" fill="none" stroke="#9485ff" stroke-width="0.42" />
+<path d="M15 42C23 42 22 21 30 21S37 57 45 57 53 27 60 27 67 52 74 52 81 32 91 32" fill="none" stroke="#71dfff" stroke-width="5" opacity=".24"/>
+<path d="M15 42C23 42 22 21 30 21S37 57 45 57 53 27 60 27 67 52 74 52 81 32 91 32" fill="none" stroke="#8bfffd" stroke-width="2.4" />
+<rect x="18" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="30" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="42" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="54" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="66" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="78" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<rect x="90" y="71" width="7" height="3" rx="1" fill="#8473d8" stroke="none" stroke-width="1"/>
+<ellipse cx="116.00" cy="23.00" rx="13.00" ry="13.00" fill="#9581e1" stroke="#f5f0ff" stroke-width="1"/>
+<ellipse cx="115.00" cy="24.00" rx="11.00" ry="11.00" fill="url(#edge)" stroke="none" stroke-width="1"/>
+<ellipse cx="113.00" cy="25.00" rx="10.00" ry="10.00" fill="url(#knob)" stroke="#fff" stroke-width="0.8"/>
+<path d="M113 25l2 -9" fill="none" stroke="#694acc" stroke-width="1.5" />
+<ellipse cx="108.00" cy="46.00" rx="7.00" ry="7.00" fill="#9581e1" stroke="#f5f0ff" stroke-width="1"/>
+<ellipse cx="107.00" cy="47.00" rx="5.00" ry="5.00" fill="url(#edge)" stroke="none" stroke-width="1"/>
+<ellipse cx="105.00" cy="48.00" rx="4.00" ry="4.00" fill="url(#knob)" stroke="#fff" stroke-width="0.8"/>
+<path d="M105 48l2 -3" fill="none" stroke="#694acc" stroke-width="1.5" />
+<ellipse cx="126.00" cy="46.00" rx="7.00" ry="7.00" fill="#9581e1" stroke="#f5f0ff" stroke-width="1"/>
+<ellipse cx="125.00" cy="47.00" rx="5.00" ry="5.00" fill="url(#edge)" stroke="none" stroke-width="1"/>
+<ellipse cx="123.00" cy="48.00" rx="4.00" ry="4.00" fill="url(#knob)" stroke="#fff" stroke-width="0.8"/>
+<path d="M123 48l2 -3" fill="none" stroke="#694acc" stroke-width="1.5" />
+<ellipse cx="108.00" cy="65.00" rx="7.00" ry="7.00" fill="#9581e1" stroke="#f5f0ff" stroke-width="1"/>
+<ellipse cx="107.00" cy="66.00" rx="5.00" ry="5.00" fill="url(#edge)" stroke="none" stroke-width="1"/>
+<ellipse cx="105.00" cy="67.00" rx="4.00" ry="4.00" fill="url(#knob)" stroke="#fff" stroke-width="0.8"/>
+<path d="M105 67l2 -3" fill="none" stroke="#694acc" stroke-width="1.5" />
+<ellipse cx="126.00" cy="65.00" rx="7.00" ry="7.00" fill="#9581e1" stroke="#f5f0ff" stroke-width="1"/>
+<ellipse cx="125.00" cy="66.00" rx="5.00" ry="5.00" fill="url(#edge)" stroke="none" stroke-width="1"/>
+<ellipse cx="123.00" cy="67.00" rx="4.00" ry="4.00" fill="url(#knob)" stroke="#fff" stroke-width="0.8"/>
+<path d="M123 67l2 -3" fill="none" stroke="#694acc" stroke-width="1.5" />
+</g>
+<g transform="translate(215 68) skewY(-30)">
+<rect x="0" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="4" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="8" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="12" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="16" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="20" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="24" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+<rect x="28" y="0" width="2.4" height="26" rx="1.2" fill="#4931a4" stroke="none" stroke-width="1"/>
+</g>
+</svg>
