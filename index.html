@@ -19,9 +19,8 @@
     h1, h2, h3, p { margin: 0 }
     main { width: min(1120px, 90%); margin: clamp(32px, 7vh, 90px) auto 56px }
     .landscape {
-      /* Original 1079 × 1154 at 25%, rounded to whole CSS pixels. */
       --tile-width: 270px;
-      --tile-height: 289px;
+      --tile-height: 270px;
       position: fixed;
       inset: 0;
       overflow: hidden;
@@ -36,7 +35,7 @@
     .landscape::before {
       top: calc(-1 * var(--tile-height));
       left: calc(-1 * var(--tile-width));
-      background: url("assets/lake.webp") 0 0 / var(--tile-width) var(--tile-height) repeat;
+      background: url("assets/mint-question.webp") 0 0 / var(--tile-width) var(--tile-height) repeat;
     }
     .landscape::after {
       background: linear-gradient(105deg, #051d31b8, #041c2a22 54%, #05233133),
