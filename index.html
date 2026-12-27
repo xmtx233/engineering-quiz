@@ -3,60 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2456da">
+  <meta name="theme-color" content="#17353e">
   <title>工科刷题 · 项目分支</title>
   <link rel="icon" href="assets/logo.svg">
   <style>
     * { box-sizing: border-box }
     body {
-      background: #f5f7fc;
+      background: #17353e;
+      display: flow-root;
+      min-height: 100vh;
       color: #142340;
       margin: 0;
       font: 16px/1.5 system-ui, "Microsoft YaHei", sans-serif;
     }
     h1, h2, h3, p { margin: 0 }
     main { width: min(1120px, 90%); margin: clamp(32px, 7vh, 90px) auto 56px }
-    header {
-      position: relative;
-      isolation: isolate;
+    .landscape {
+      position: fixed;
+      inset: 0;
       overflow: hidden;
-      background: linear-gradient(112deg,#1843c4, #2761e9 52%, #478dff);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .landscape img {
+      width: 100%;
+      height: 112%;
+      object-fit: cover;
+      object-position: 50% 36%;
+    }
+    .landscape::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, #051d31b8, #041c2a22 54%, #05233133),
+                  linear-gradient(transparent 24%, #02162866 60%, #02162888);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .landscape img { animation: drift 16s ease-in-out infinite alternate }
+      @keyframes drift { to { transform: translateY(-10%) } }
+    }
+    @media (max-aspect-ratio: 5/4) {
+      .landscape img { object-position: 12% 74% }
+    }
+    header {
       color: white;
-      border-radius: 24px;
-      padding: 0 5%;
+      text-shadow: 0 2px 12px #001e36a6;
       height: clamp(206px, 20vw, 250px);
       display: flex;
       flex-direction: column;
       justify-content: center;
-      box-shadow: 0 12px 28px -18px #144ed2a6;
     }
-    header::before, .art::before {
+    .art::before {
       content: "";
       position: absolute;
       inset: 0;
-      background-image: linear-gradient(#d8eaff30 1px, transparent 1px),
-                        linear-gradient(90deg, #d8eaff30 1px, transparent 1px);
-      background-size: 26px 26px;
-      mask-image: linear-gradient(90deg, transparent 10%, black 90%);
       z-index: -1;
-    }
-    .drawing {
-      position: absolute;
-      z-index: -1;
-      right: 1%;
-      width: 56%;
     }
     .mark { width: 42px; height: 42px; filter: brightness(0) invert(1); margin-bottom: 10px }
     h1 { font-size: clamp(36px, 4vw, 48px); line-height: 1.25; letter-spacing: .06em }
-    header p { color: #e2eeff; margin-top: 12px; letter-spacing: .045em; font-size: 17px }
+    header p { color: #fff; margin-top: 12px; letter-spacing: .045em; font-size: 17px }
     h2 {
+      color: white;
+      text-shadow: 0 1px 6px #031323cc;
       display: flex;
       align-items: center;
       gap: 11px;
       margin: 38px 0 18px;
       font-size: 23px;
     }
-    h2::before { content:""; width: 5px; height: 22px; border-radius: 4px; background: #2964ee }
+    h2::before { content:""; width: 5px; height: 22px; border-radius: 4px; background: #8cdef6 }
     nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px) }
     a {
       --accent: #215bde;
@@ -124,26 +139,28 @@
     @media (max-width: 960px) {
       main { width: 94% }
       .ref { font-size: 12px; gap: 4px }
-      .drawing { width: 53% }
       header p { font-size: 15px }
     }
     @media (min-width: 801px) and (max-height: 790px) {
       main { margin: 4vh auto 24px }
       header { height: clamp(180px, 30vh, 230px) }
-      .drawing { max-height: 102%; right: 2% }
       h1 { font-size: 40px }
-      h2 { margin: 25px 0 15px }
+      h2 {
+      color: white;
+      text-shadow: 0 1px 6px #031323cc; margin: 25px 0 15px }
       .art { height: clamp(126px, 21vh, 165px) }
       .copy { padding-block: 17px }
       .ref { margin-bottom: 16px }
     }
     @media (max-width: 800px) {
       main { width: min(92%, 630px); margin-top: 24px }
-      header { border-radius: 18px; height: 170px }
+      header { height: clamp(185px, 33svh, 340px) }
       .mark { width: 30px; height: 30px; margin-bottom: 6px }
       h1 { font-size: 30px }
       header p { font-size: 14px; letter-spacing: 0; margin-top: 8px }
-      h2 { font-size: 20px; margin: 26px 0 14px }
+      h2 {
+      color: white;
+      text-shadow: 0 1px 6px #031323cc; font-size: 20px; margin: 26px 0 14px }
       nav { grid-template-columns: 1fr }
       a { display: flex; border-radius: 16px }
       .art { width: 32%; flex: none; height: auto; overflow: hidden }
@@ -154,8 +171,7 @@
       a:hover .enter { color: var(--accent); background: none }
     }
     @media (max-width: 520px) {
-      header { height: 142px; padding-left: 6% }
-      .drawing { width: 76%; max-width: 330px; right: -19%; transform: rotate(-12deg) }
+      header { height: clamp(160px, 32svh, 320px); padding-left: 2% }
       header p { display: none }
       h1 { font-size: 27px }
       .copy { padding: 16px 12px }
@@ -175,9 +191,11 @@
     </symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
   </svg>
+  <div class="landscape" aria-hidden="true">
+    <img src="assets/lake.webp" alt="" fetchpriority="high">
+  </div>
   <main>
     <header>
-      <img class="drawing" src="assets/assembly.svg" alt="">
       <img class="mark" src="assets/logo.svg" alt="">
       <h1>工科刷题</h1>
       <p>选择一个项目分支，开始练习。</p>
