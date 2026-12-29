@@ -10,14 +10,16 @@
     * { box-sizing: border-box }
     body {
       background: #17353e;
-      display: flow-root;
+      display: flex;
+      flex-direction: column;
       min-height: 100vh;
+      min-height: 100svh;
       color: #142340;
       margin: 0;
       font: 16px/1.5 system-ui, "Microsoft YaHei", sans-serif;
     }
     h1, h2, h3, p { margin: 0 }
-    main { width: min(1120px, 90%); margin: clamp(32px, 7vh, 90px) auto 56px }
+    main { width: min(1120px, 90%); margin: clamp(32px, 7vh, 90px) auto 24px }
     .landscape {
       --tile-width: 270px;
       --tile-height: 270px;
@@ -184,6 +186,30 @@
       .ref { font-size: 12px }
       .ref svg { width: 15px }
     }
+    @font-face {
+      font-family: "HarmonyOS Sans SC";
+      src: local("HarmonyOS Sans SC Medium"), url("assets/HarmonyOS_Sans_SC_Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-display: swap;
+    }
+    .visitors {
+      align-self: center;
+      display: grid;
+      justify-items: center;
+      gap: 4px;
+      margin: auto 0 max(16px, env(safe-area-inset-bottom));
+      padding: 8px 21px 9px;
+      border: 1px solid #ffffff38;
+      border-radius: 18px;
+      background: #0a2238d9;
+      box-shadow: 0 4px 14px #041e322b;
+      color: white;
+      font: 500 15px/1.4 "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+    }
+    .visitors p { display: flex; align-items: center; gap: 7px }
+    .visitors svg, .visitors output { color: #9aeee2 }
+    .visitors output { font-size: 20px; line-height: 1.2; font-variant-numeric: tabular-nums }
+    .visitors small { color: #d1e1ef; font: 12px/1.35 system-ui, sans-serif }
   </style>
 </head>
 <body>
@@ -239,5 +265,43 @@
       </a>
     </nav>
   </main>
+  <footer class="visitors" title="由不蒜子统计今日访问首页的独立访客">
+    <p>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="9" cy="7" r="3.5"/>
+        <path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.5M18 14q4 1 4 6"/>
+      </svg>
+      今日访问人数 <output id="visitors" aria-label="今日访问人数">—</output> 人
+    </p>
+    <small>字体使用 HarmonyOS Sans</small>
+  </footer>
+  <script>
+    (() => {
+      if (location.hostname !== 'xmtx233.github.io') return;
+      const counter = document.getElementById('visitors');
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 9000);
+      // Send only the canonical homepage URL, without query parameters or referring pages.
+      fetch('https://cdn.busuanzi.cc/api.php', {
+        method: 'POST',
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        body: JSON.stringify({ url: 'https://xmtx233.github.io/engineering-quiz/', referrer: '' }),
+        signal: controller.signal
+      }).then(response => {
+        if (!response.ok) throw new Error('Counter unavailable');
+        return response.json();
+      }).then(data => {
+        const count = data.busuanzi_today_uv;
+        if (!/^\d+$/.test(String(count)) || !Number.isSafeInteger(Number(count))) {
+          throw new Error('Invalid visitor count');
+        }
+        counter.textContent = Number(count).toLocaleString('zh-CN');
+      }).catch(() => {
+        counter.textContent = '—';
+        counter.setAttribute('aria-label', '访客统计暂时不可用');
+      }).finally(() => clearTimeout(timeout));
+    })();
+  </script>
 </body>
 </html>
