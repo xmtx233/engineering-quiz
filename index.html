@@ -194,11 +194,8 @@
     }
     .visitors {
       align-self: center;
-      display: grid;
-      justify-items: center;
-      gap: 4px;
       margin: auto 0 max(16px, env(safe-area-inset-bottom));
-      padding: 8px 21px 9px;
+      padding: 8px 13px 8px 18px;
       border: 1px solid #ffffff38;
       border-radius: 18px;
       background: #0a2238d9;
@@ -209,7 +206,27 @@
     .visitors p { display: flex; align-items: center; gap: 7px }
     .visitors svg, .visitors output { color: #9aeee2 }
     .visitors output { font-size: 20px; line-height: 1.2; font-variant-numeric: tabular-nums }
-    .visitors small { color: #d1e1ef; font: 12px/1.35 system-ui, sans-serif }
+    .visitor-info {
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .visitor-info:focus-visible { outline: 2px solid white; border-radius: 50% }
+    #visitor-notice {
+      max-width: min(90vw, 340px);
+      padding: 18px 22px;
+      border: 1px solid #ffffff38;
+      border-radius: 16px;
+      background: #0a2238;
+      color: white;
+      font: 15px/1.8 system-ui, sans-serif;
+    }
+    #visitor-notice::backdrop { background: #041e3244 }
   </style>
 </head>
 <body>
@@ -272,9 +289,19 @@
         <path d="M2 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4a3.5 3.5 0 0 1 0 6.5M18 14q4 1 4 6"/>
       </svg>
       今日访问人数 <output id="visitors" aria-label="今日访问人数">—</output> 人
+      <button class="visitor-info" type="button" aria-label="查看访客统计和字体说明" title="访客统计和字体说明" popovertarget="visitor-notice">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 11v5M12 7.5v.3"/>
+        </svg>
+      </button>
     </p>
-    <small>字体使用 HarmonyOS Sans</small>
   </footer>
+  <div id="visitor-notice" popover>
+    不蒜子统计今日访问首页的独立访客。<br>
+    本站使用 HarmonyOS Sans 字体。<br>
+    <small lang="en">Copyright 2021 Huawei Device Co., Ltd.</small>
+  </div>
   <script>
     (() => {
       if (location.hostname !== 'xmtx233.github.io') return;
