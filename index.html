@@ -22,7 +22,7 @@
     main { width: min(1120px, 90%); margin: clamp(32px, 7vh, 90px) auto 24px }
     .landscape {
       --tile-width: 270px;
-      --tile-height: 270px;
+      --tile-height: 276px;
       position: fixed;
       inset: 0;
       overflow: hidden;
@@ -37,7 +37,7 @@
     .landscape::before {
       top: calc(-1 * var(--tile-height));
       left: calc(-1 * var(--tile-width));
-      background: url("assets/mint-question.webp") 0 0 / var(--tile-width) var(--tile-height) repeat;
+      background: url("assets/spring-greeting.webp") 0 0 / var(--tile-width) var(--tile-height) repeat;
     }
     .landscape::after {
       background: linear-gradient(105deg, #051d31b8, #041c2a22 54%, #05233133),
@@ -90,8 +90,7 @@
       border-radius: 20px;
       overflow: hidden;
     }
-    .plc { --accent: #076764; --wash: #e2f5f3; --tint: #bdece7 }
-    .mold { --accent: #007e73; --wash: #e6f8f5; --tint: #d0f4ef }
+    .hydraulics { --accent: #076764; --wash: #e2f5f3; --tint: #bdece7 }
     .control { --accent: #6844cf; --wash: #f1edff; --tint: #e8dfff }
     .art {
       height: clamp(145px, 14vw, 176px);
@@ -256,19 +255,19 @@
         </div>
       </a>
       -->
-      <a class="plc" href="branches/electrical-plc.html">
-        <div class="art"><img src="assets/plc.svg" alt=""></div>
+      <a class="hydraulics" href="branches/hydraulics.html">
+        <div class="art"><img src="assets/hydraulics.svg" alt=""></div>
         <div class="copy">
-          <h3>电器控制与PLC</h3>
-          <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>review/electrical-plc</p>
+          <h3>液压传动</h3>
+          <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>review/hydraulics</p>
           <span class="enter">进入网站<svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </div>
       </a>
-      <a class="mold" href="branches/injection-molding.html">
-        <div class="art"><img src="assets/molding.svg" alt=""></div>
+      <a href="branches/mechanical-design.html">
+        <div class="art"><img src="assets/machining.svg" alt=""></div>
         <div class="copy">
-          <h3>注塑刷题</h3>
-          <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>review/injection-molding</p>
+          <h3>机械设计</h3>
+          <p class="ref"><svg aria-hidden="true"><use href="#branch"/></svg>review/mechanical-design</p>
           <span class="enter">进入网站<svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </div>
       </a>
